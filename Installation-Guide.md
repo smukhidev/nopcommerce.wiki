@@ -1,4 +1,4 @@
-![shurjoPay](https://www.shurjopay.com.bd/)
+![](https://www.shurjopay.com.bd/wp-content/uploads/2018/10/logo.png)
 
 sM Nopcommerce Plugins
 
