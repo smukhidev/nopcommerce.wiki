@@ -1,1 +1,1 @@
-Contact us e-mail: shurjopay@shurjomukhi.com.bd | Mobile: +88 018 8502 2022
+Website https://shurjopay.com.bd | e-mail: shurjopay@shurjomukhi.com.bd | Mobile: +88 018 8502 2022
